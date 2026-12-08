@@ -1,1 +1,365 @@
-{"spider":"https://ghproxy.net/https://raw.githubusercontent.com/apei583/tvbox/master/jar/pg.jar;md5;dffec63fb83a2b31b8606bd4bf6bead9","lives":[{"epg":"https://live.fanmingming.cn/e.xml","logo":"https://live.fanmingming.cn/tv/CCTV1.png","name":"电视直播·央视卫视","type":0,"url":"https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/TVLives.txt"},{"epg":"http://epg.51zmt.top:8000/e.xml","name":"电视直播·备用","type":0,"url":"https://live.zbds.top/tv/iptv4.m3u"},{"name":"电视直播·备用2","type":0,"url":"https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"},{"name":"全球·全部","type":0,"url":"https://iptv-org.github.io/iptv/index.m3u"},{"name":"全球·按国家","type":0,"url":"https://iptv-org.github.io/iptv/index.country.m3u"},{"name":"全球·新闻","type":0,"url":"https://iptv-org.github.io/iptv/categories/news.m3u"},{"name":"全球·体育","type":0,"url":"https://iptv-org.github.io/iptv/categories/sports.m3u"},{"name":"全球·电影","type":0,"url":"https://iptv-org.github.io/iptv/categories/movies.m3u"},{"name":"全球·音乐","type":0,"url":"https://iptv-org.github.io/iptv/categories/music.m3u"},{"name":"美国","type":0,"url":"https://iptv-org.github.io/iptv/countries/us.m3u"},{"name":"英国","type":0,"url":"https://iptv-org.github.io/iptv/countries/uk.m3u"},{"name":"日本","type":0,"url":"https://iptv-org.github.io/iptv/countries/jp.m3u"},{"name":"韩国","type":0,"url":"https://iptv-org.github.io/iptv/countries/kr.m3u"},{"name":"中国","type":0,"url":"https://iptv-org.github.io/iptv/countries/cn.m3u"},{"name":"德国","type":0,"url":"https://iptv-org.github.io/iptv/countries/de.m3u"},{"name":"法国","type":0,"url":"https://iptv-org.github.io/iptv/countries/fr.m3u"},{"name":"印度","type":0,"url":"https://iptv-org.github.io/iptv/countries/in.m3u"},{"name":"加拿大","type":0,"url":"https://iptv-org.github.io/iptv/countries/ca.m3u"},{"name":"Free-TV精选","type":0,"url":"https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"},{"name":"南风直播","type":0,"url":"https://cdn.jsdelivr.net/gh/yoursmile66/TVBox@main/live.txt"},{"name":"虎牙一起看","type":0,"url":"https://sub.ottiptv.cc/huyayqk.m3u"},{"name":"斗鱼一起看","type":0,"url":"https://sub.ottiptv.cc/douyuyqk.m3u"},{"name":"B站直播","type":0,"url":"https://sub.ottiptv.cc/bililive.m3u"},{"name":"YY轮播","type":0,"url":"https://sub.ottiptv.cc/yylunbo.m3u"}],"sites":[{"api":"http://cj.ffzyapi.com/api.php/provide/vod/","filterable":1,"key":"ffzy","name":"非凡","quickSearch":1,"searchable":1,"type":1},{"api":"https://bfzyapi.com/api.php/provide/vod/","filterable":1,"key":"bfzy","name":"暴风","quickSearch":1,"searchable":1,"type":1},{"api":"https://api.guangsuapi.com/api.php/provide/vod/","filterable":1,"key":"gs","name":"光速","quickSearch":1,"searchable":1,"type":1},{"api":"https://www.huyaapi.com/api.php/provide/vod/","filterable":1,"key":"huya","name":"虎牙","quickSearch":1,"searchable":1,"type":1},{"api":"https://hhzyapi.com/api.php/provide/vod/","filterable":1,"key":"hhzy","name":"豪华","quickSearch":1,"searchable":1,"type":1},{"api":"https://api.xinlangapi.com/api.php/provide/vod","filterable":1,"key":"xl","name":"新狼","quickSearch":1,"searchable":1,"type":1},{"api":"https://caiji.moduapi.cc/api.php/provide/vod/","filterable":1,"key":"md","name":"魔都","quickSearch":1,"searchable":1,"type":1},{"api":"https://jszyapi.com/api.php/provide/vod/","filterable":1,"key":"js","name":"极速","quickSearch":1,"searchable":1,"type":1},{"key":"lz","name":"量子","api":"http://cj.lziapi.com/api.php/provide/vod/","type":1,"searchable":1,"quickSearch":1,"filterable":1},{"key":"hn","name":"红牛","api":"https://www.hongniuzy2.com/api.php/provide/vod/","type":1,"searchable":1,"quickSearch":1,"filterable":1},{"key":"wj","name":"无尽","api":"https://api.wujinapi.com/api.php/provide/vod/","type":1,"searchable":1,"quickSearch":1,"filterable":1},{"key":"bd","name":"百度","api":"https://api.apibdzy.com/api.php/provide/vod/","type":1,"searchable":1,"quickSearch":1,"filterable":1},{"key":"360","name":"360","api":"https://360zy.com/api.php/provide/vod/","type":1,"searchable":1,"quickSearch":1,"filterable":1},{"key":"dytt","name":"电影天堂","api":"http://caiji.dyttzyapi.com/api.php/provide/vod/","type":1,"searchable":1,"quickSearch":1,"filterable":1},{"key":"jl","name":"巨量","api":"https://api.juliang.live/api/provide/vod","type":1,"searchable":1,"quickSearch":1,"filterable":1},{"key":"tp","name":"淘片","api":"https://taopianapi.com/cjapi/mc/vod/json.html","type":1,"searchable":1,"quickSearch":1,"filterable":1},{"key":"wzy","name":"无资源","api":"https://api.ffzyapi.com/api.php/provide/vod/","type":1,"searchable":1,"quickSearch":1,"filterable":1},{"key":"subo","name":"速播","api":"https://subocaiji.com/api.php/provide/vod/","type":1,"searchable":1,"quickSearch":1,"filterable":1},{"key":"ikun","name":"iKun","api":"https://ikunzyapi.com/api.php/provide/vod/","type":1,"searchable":1,"quickSearch":1,"filterable":1},{"key":"aiku","name":"爱酷","type":1,"api":"https://cj.json.icu/aiku.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1},{"key":"yunbo","name":"云播TV","type":1,"api":"https://www.yunbo.net/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1},{"key":"xigua","name":"西瓜","type":1,"api":"https://backup.xigua-api.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1},{"key":"rycj","name":"rycj","type":1,"api":"https://cj.rycjapi.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1},{"key":"iqiyi","name":"iqiyi","type":1,"api":"https://iqiyizyapi.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1},{"key":"jinying","name":"金鹰","type":1,"api":"https://jinyingzy.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1},{"key":"cz","name":"厂长资源","type":3,"api":"https://cdn.jsdelivr.net/gh/apei583/tvbox@master/lib/drpy2.min.js","ext":"https://cdn.jsdelivr.net/gh/q752311010-sketch/dianyingjuhe@aedf8759ae469a8d4e37ea4efd480a01c7b40a17/public/drpy/changzhang.js","searchable":1,"quickSearch":1,"filterable":0}]}
+{
+    "spider": "https://ghproxy.net/https://raw.githubusercontent.com/apei583/tvbox/master/jar/pg.jar;md5;dffec63fb83a2b31b8606bd4bf6bead9",
+    "lives": [
+        {
+            "epg": "https://live.fanmingming.cn/e.xml",
+            "logo": "https://live.fanmingming.cn/tv/CCTV1.png",
+            "name": "电视直播·央视卫视",
+            "type": 0,
+            "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/TVLives.txt"
+        },
+        {
+            "epg": "http://epg.51zmt.top:8000/e.xml",
+            "name": "电视直播·备用",
+            "type": 0,
+            "url": "https://live.zbds.top/tv/iptv4.m3u"
+        },
+        {
+            "name": "电视直播·备用2",
+            "type": 0,
+            "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"
+        },
+        {
+            "name": "全球·全部",
+            "type": 0,
+            "url": "https://iptv-org.github.io/iptv/index.m3u"
+        },
+        {
+            "name": "全球·按国家",
+            "type": 0,
+            "url": "https://iptv-org.github.io/iptv/index.country.m3u"
+        },
+        {
+            "name": "全球·新闻",
+            "type": 0,
+            "url": "https://iptv-org.github.io/iptv/categories/news.m3u"
+        },
+        {
+            "name": "全球·体育",
+            "type": 0,
+            "url": "https://iptv-org.github.io/iptv/categories/sports.m3u"
+        },
+        {
+            "name": "全球·电影",
+            "type": 0,
+            "url": "https://iptv-org.github.io/iptv/categories/movies.m3u"
+        },
+        {
+            "name": "全球·音乐",
+            "type": 0,
+            "url": "https://iptv-org.github.io/iptv/categories/music.m3u"
+        },
+        {
+            "name": "美国",
+            "type": 0,
+            "url": "https://iptv-org.github.io/iptv/countries/us.m3u"
+        },
+        {
+            "name": "英国",
+            "type": 0,
+            "url": "https://iptv-org.github.io/iptv/countries/uk.m3u"
+        },
+        {
+            "name": "日本",
+            "type": 0,
+            "url": "https://iptv-org.github.io/iptv/countries/jp.m3u"
+        },
+        {
+            "name": "韩国",
+            "type": 0,
+            "url": "https://iptv-org.github.io/iptv/countries/kr.m3u"
+        },
+        {
+            "name": "中国",
+            "type": 0,
+            "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
+        },
+        {
+            "name": "德国",
+            "type": 0,
+            "url": "https://iptv-org.github.io/iptv/countries/de.m3u"
+        },
+        {
+            "name": "法国",
+            "type": 0,
+            "url": "https://iptv-org.github.io/iptv/countries/fr.m3u"
+        },
+        {
+            "name": "印度",
+            "type": 0,
+            "url": "https://iptv-org.github.io/iptv/countries/in.m3u"
+        },
+        {
+            "name": "加拿大",
+            "type": 0,
+            "url": "https://iptv-org.github.io/iptv/countries/ca.m3u"
+        },
+        {
+            "name": "Free-TV精选",
+            "type": 0,
+            "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+        },
+        {
+            "name": "南风直播",
+            "type": 0,
+            "url": "https://cdn.jsdelivr.net/gh/yoursmile66/TVBox@main/live.txt"
+        },
+        {
+            "name": "虎牙一起看",
+            "type": 0,
+            "url": "https://sub.ottiptv.cc/huyayqk.m3u"
+        },
+        {
+            "name": "斗鱼一起看",
+            "type": 0,
+            "url": "https://sub.ottiptv.cc/douyuyqk.m3u"
+        },
+        {
+            "name": "B站直播",
+            "type": 0,
+            "url": "https://sub.ottiptv.cc/bililive.m3u"
+        },
+        {
+            "name": "YY轮播",
+            "type": 0,
+            "url": "https://sub.ottiptv.cc/yylunbo.m3u"
+        }
+    ],
+    "sites": [
+        {
+            "api": "http://cj.ffzyapi.com/api.php/provide/vod/",
+            "filterable": 1,
+            "key": "ffzy",
+            "name": "非凡",
+            "quickSearch": 1,
+            "searchable": 1,
+            "type": 1
+        },
+        {
+            "api": "https://bfzyapi.com/api.php/provide/vod/",
+            "filterable": 1,
+            "key": "bfzy",
+            "name": "暴风",
+            "quickSearch": 1,
+            "searchable": 1,
+            "type": 1
+        },
+        {
+            "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+            "filterable": 1,
+            "key": "gs",
+            "name": "光速",
+            "quickSearch": 1,
+            "searchable": 1,
+            "type": 1
+        },
+        {
+            "api": "https://www.huyaapi.com/api.php/provide/vod/",
+            "filterable": 1,
+            "key": "huya",
+            "name": "虎牙",
+            "quickSearch": 1,
+            "searchable": 1,
+            "type": 1
+        },
+        {
+            "api": "https://hhzyapi.com/api.php/provide/vod/",
+            "filterable": 1,
+            "key": "hhzy",
+            "name": "豪华",
+            "quickSearch": 1,
+            "searchable": 1,
+            "type": 1
+        },
+        {
+            "api": "https://api.xinlangapi.com/api.php/provide/vod",
+            "filterable": 1,
+            "key": "xl",
+            "name": "新狼",
+            "quickSearch": 1,
+            "searchable": 1,
+            "type": 1
+        },
+        {
+            "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+            "filterable": 1,
+            "key": "md",
+            "name": "魔都",
+            "quickSearch": 1,
+            "searchable": 1,
+            "type": 1
+        },
+        {
+            "api": "https://jszyapi.com/api.php/provide/vod/",
+            "filterable": 1,
+            "key": "js",
+            "name": "极速",
+            "quickSearch": 1,
+            "searchable": 1,
+            "type": 1
+        },
+        {
+            "key": "lz",
+            "name": "量子",
+            "api": "http://cj.lziapi.com/api.php/provide/vod/",
+            "type": 1,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "hn",
+            "name": "红牛",
+            "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+            "type": 1,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "wj",
+            "name": "无尽",
+            "api": "https://api.wujinapi.com/api.php/provide/vod/",
+            "type": 1,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "bd",
+            "name": "百度",
+            "api": "https://api.apibdzy.com/api.php/provide/vod/",
+            "type": 1,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "360",
+            "name": "360",
+            "api": "https://360zy.com/api.php/provide/vod/",
+            "type": 1,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "dytt",
+            "name": "电影天堂",
+            "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/",
+            "type": 1,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "jl",
+            "name": "巨量",
+            "api": "https://api.juliang.live/api/provide/vod",
+            "type": 1,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "tp",
+            "name": "淘片",
+            "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+            "type": 1,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "wzy",
+            "name": "无资源",
+            "api": "https://api.ffzyapi.com/api.php/provide/vod/",
+            "type": 1,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "subo",
+            "name": "速播",
+            "api": "https://subocaiji.com/api.php/provide/vod/",
+            "type": 1,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "ikun",
+            "name": "iKun",
+            "api": "https://ikunzyapi.com/api.php/provide/vod/",
+            "type": 1,
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "aiku",
+            "name": "爱酷",
+            "type": 1,
+            "api": "https://cj.json.icu/aiku.php/provide/vod/",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "yunbo",
+            "name": "云播TV",
+            "type": 1,
+            "api": "https://www.yunbo.net/api.php/provide/vod/",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "xigua",
+            "name": "西瓜",
+            "type": 1,
+            "api": "https://backup.xigua-api.com/api.php/provide/vod/",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "rycj",
+            "name": "rycj",
+            "type": 1,
+            "api": "https://cj.rycjapi.com/api.php/provide/vod/",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "iqiyi",
+            "name": "iqiyi",
+            "type": 1,
+            "api": "https://iqiyizyapi.com/api.php/provide/vod/",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "jinying",
+            "name": "金鹰",
+            "type": 1,
+            "api": "https://jinyingzy.com/api.php/provide/vod/",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
+        },
+        {
+            "key": "cz",
+            "name": "厂长资源",
+            "type": 3,
+            "api": "https://cdn.jsdelivr.net/gh/apei583/tvbox@master/lib/drpy2.min.js",
+            "ext": "https://cdn.jsdelivr.net/gh/q752311010-sketch/dianyingjuhe@52f17aa44c999389f5abe3ac28ba5ea79095bab3/public/drpy/changzhang.js",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 0
+        }
+    ]
+}
