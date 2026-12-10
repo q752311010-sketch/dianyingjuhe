@@ -20,6 +20,11 @@
             "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"
         },
         {
+            "name": "综合直播·445569",
+            "type": 0,
+            "url": "https://iptv.445569.xyz/live.m3u"
+        },
+        {
             "name": "全球·全部",
             "type": 0,
             "url": "https://iptv-org.github.io/iptv/index.m3u"
