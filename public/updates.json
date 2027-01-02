@@ -27,15 +27,15 @@
       "notes": "新增GitHub镜像池更新：自动测速、失效切换、镜像列表自动更新"
     },
     "com.jj.musebrowser": {
-      "versionCode": 16,
-      "versionName": "1.0.15",
-      "apk": "https://github.com/q752311010-sketch/muse-assistant/releases/download/v8.2.12-browser1.0.15/muse-browser-module-1.0.15.apk",
-      "url": "https://github.com/q752311010-sketch/muse-assistant/releases/download/v8.2.12-browser1.0.15/muse-browser-module-1.0.15.apk",
-      "single_url": "https://github.com/q752311010-sketch/muse-assistant/releases/download/v8.2.12-browser1.0.15/muse-browser-module-1.0.15.apk",
-      "sha256": "e4141f4181b0fd566581d2f1437ec186c97b340a7a0acc1d87198f0698a69f6a",
-      "md5": "de821b7d24e06d415f88a6452f85d92c",
+      "versionCode": 17,
+      "versionName": "1.0.16",
+      "apk": "https://github.com/q752311010-sketch/muse-assistant/releases/download/v8.2.12-browser1.0.16/muse-browser-module-1.0.16.apk",
+      "url": "https://github.com/q752311010-sketch/muse-assistant/releases/download/v8.2.12-browser1.0.16/muse-browser-module-1.0.16.apk",
+      "single_url": "https://github.com/q752311010-sketch/muse-assistant/releases/download/v8.2.12-browser1.0.16/muse-browser-module-1.0.16.apk",
+      "sha256": "44888af116658c4ca501b2938512fcd31a502cf139bd23ca092e32974b38f7b3",
+      "md5": "ec2be34544d37bcb8864ecf317339660",
       "size": 130500715,
-      "notes": "浏览器模块1.0.15：标签页整理一键清空、全中文、中文错误页、网站数据全读、长按复制、广告弹窗拦截、本站控制、身份标识、脚本样式、删元素、源码控制台网络、整页PDF夜间、多线程下载、账号隔离、请求头代理"
+      "notes": "浏览器模块1.0.16：修复桌面版网站切换真生效（桌面身份+宽页面），抖音开放平台实测电脑版；含1.0.15全部自由功能"
     }
   },
   "muse-agent": {
@@ -49,15 +49,15 @@
     "notes": "修复操控图标闪烁没动画：动画持续播放，图案正常显示；手势不变"
   },
   "muse-browser-module": {
-    "versionCode": 16,
-    "versionName": "1.0.15",
-    "apk": "https://github.com/q752311010-sketch/muse-assistant/releases/download/v8.2.12-browser1.0.15/muse-browser-module-1.0.15.apk",
-    "url": "https://github.com/q752311010-sketch/muse-assistant/releases/download/v8.2.12-browser1.0.15/muse-browser-module-1.0.15.apk",
-    "single_url": "https://github.com/q752311010-sketch/muse-assistant/releases/download/v8.2.12-browser1.0.15/muse-browser-module-1.0.15.apk",
-    "sha256": "e4141f4181b0fd566581d2f1437ec186c97b340a7a0acc1d87198f0698a69f6a",
-    "md5": "de821b7d24e06d415f88a6452f85d92c",
+    "versionCode": 17,
+    "versionName": "1.0.16",
+    "apk": "https://github.com/q752311010-sketch/muse-assistant/releases/download/v8.2.12-browser1.0.16/muse-browser-module-1.0.16.apk",
+    "url": "https://github.com/q752311010-sketch/muse-assistant/releases/download/v8.2.12-browser1.0.16/muse-browser-module-1.0.16.apk",
+    "single_url": "https://github.com/q752311010-sketch/muse-assistant/releases/download/v8.2.12-browser1.0.16/muse-browser-module-1.0.16.apk",
+    "sha256": "44888af116658c4ca501b2938512fcd31a502cf139bd23ca092e32974b38f7b3",
+    "md5": "ec2be34544d37bcb8864ecf317339660",
     "size": 130500715,
-    "notes": "浏览器模块1.0.15：标签页整理一键清空、全中文、中文错误页、网站数据全读、长按复制、广告弹窗拦截、本站控制、身份标识、脚本样式、删元素、源码控制台网络、整页PDF夜间、多线程下载、账号隔离、请求头代理"
+    "notes": "浏览器模块1.0.16：修复桌面版网站切换真生效（桌面身份+宽页面），抖音开放平台实测电脑版；含1.0.15全部自由功能"
   },
   "muse-control": {
     "versionCode": 12,
